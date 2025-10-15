@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Rian Siqueira Durigan</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Link FontAwesome para ícones -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- Navegação -->
+    <nav class="Navegacao">
+        <div class="container-nav">
+          <div class="logo">
+            <a href="#home">rian<span class="logo-underscore">_</span>durigan</a>
+        </div>
+        <ul class="menu">
+            <li><a href="#home" class="menu-link">Home</a></li>
+            <li><a href="#sobre" class="menu-link">Sobre</a></li>
+            <li><a href="#habilidades" class="menu-link">Habilidades</a></li>
+            <li><a href="#projetos" class="menu-link">Projetos</a></li>
+            <li><a href="#depoimentos" class="menu-link">Depoimentos</a></li>
+            <li><a href="#contato" class="menu-link">Contato</a></li>
+        </ul>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+            <div class="contato-botao">
+                <a href="#contato" class="menu-link">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Principal (Hero) -->
+    <main id="home" class="cabecalho">
+        <div class="texto-apresentacao">
+            <p class="saudacao">Olá, eu sou</p>
+            <h1 class="nome">Rian <span class="nome">Durigan</span></h1>
+            <h2 class="cargo">Desenvolvedor Full Stack</h2>
+            <p class="descricao">
+                Transformando ideias em experiências digitais de alto impacto.
+            </p>
+
+            <div class="acoes-apresentacao">
+                <a href="#contato" class="botao-acao">Vamos Conversar</a>
+                <a href="#projetos" class="botao-secundario">Ver Projetos</a>
+            </div>
+        </div>
+    </main>
+
+    <section id="sobre" class="secao">
+        <div class="sobre-conteudo">
+            <img src="./img/minhafoto.png" alt="Foto de Rian Durigan" class="foto-perfil">
+            <div class="sobre-texto">
+                <h2>Sobre Mim</h2>
+                <h1 class="sobre-ola">Eai, tudo certo? Pode me chamar de Rian</h1>
+                <p>
+                    Sou Engenheiro de Computação apaixonado por criar soluções digitais que fazem a diferença.
+                    Com foco em desenvolvimento web full-stack, transformo ideias complexas em interfaces intuitivas e
+                    funcionais.
+                    Minha abordagem combina código limpo, design funcional e experiência do usuário para entregar
+                    projetos que não apenas atendem, mas superam expectativas.
+                </p>
+            </div>
+        </div>
+
+        <!-- Blocos de Valores -->
+        <div class="valores-container">
+            <div class="valor">
+                <div class="valor-icone">
+                    <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center flex-shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-code-xml w-5 h-5 text-white">
+                            <path d="m18 16 4-4-4-4"></path>
+                            <path d="m6 8-4 4 4 4"></path>
+                            <path d="m14.5 4-5 16"></path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="valor-texto">
+                    <h3>Código Limpo</h3>
+                    <p>Código organizado, documentado e fácil de manter</p>
+                </div>
+            </div>
+
+            <div class="valor">
+                <div class="valor-icone">
+                    <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center flex-shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-zap w-5 h-5 text-white">
+                            <path
+                                d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z">
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="valor-texto">
+                    <h3>Performance</h3>
+                    <p>Otimização e velocidade em cada detalhe</p>
+                </div>
+            </div>
+
+            <div class="valor">
+                <div class="valor-icone">
+                    <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center flex-shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-smartphone w-5 h-5 text-white">
+                            <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+                            <path d="M12 18h.01"></path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="valor-texto">
+                    <h3>Responsividade</h3>
+                    <p>Experiência perfeita em todos os dispositivos</p>
+                </div>
+            </div>
+
+            <div class="valor">
+                <div class="valor-icone">
+                    <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center flex-shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-shield w-5 h-5 text-white">
+                            <path
+                                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="valor-texto">
+                    <h3>Segurança</h3>
+                    <p>Proteção de dados e boas práticas</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Botão Entre em Contato -->
+        <div class="btn-contato">
+            <a href="#contato">Entre em Contato</a>
+        </div>
+
+    </section>
+
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="habilidades">
+        <h2>Habilidades</h2>
+        <h1 class="titulo-habilidades">Tecnologias que Domino</h1>
+        <p class="subtitulo-habilidade">Um conjunto diversificado de habilidades para construir soluções digitais
+            completas e robustas</p>
+
+        <div class="habilidades-cards">
+            <!-- FRONT-END -->
+            <div class="card-habilidade">
+                <div class="card-header">
+                    <div class="valor-icone">
+                        <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-code-xml w-5 h-5 text-white">
+                                <path d="m18 16 4-4-4-4"></path>
+                                <path d="m6 8-4 4 4 4"></path>
+                                <path d="m14.5 4-5 16"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Front-end</h3>
+                </div>
+
+                <div class="habilidade">
+                    <p>HTML5</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="95%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>CSS3</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="92%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>JavaScript</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="90%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>React</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="85%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>Tailwind CSS</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="90%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BACK-END -->
+            <div class="card-habilidade">
+                <div class="card-header">
+                    <div class="valor-icone">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-gradient-to-r from-primary to-primary-glow flex items-center justify-center shadow-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-database w-6 h-6 text-white">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                                <path d="M3 12A9 3 0 0 0 21 12"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Back-end</h3>
+                </div>
+
+                <div class="habilidade">
+                    <p>PHP</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="90%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>Laravel</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="88%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>MySQL</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="85%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>Node.js</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="80%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>PostgreSQL</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="82%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FERRAMENTAS & OUTROS -->
+            <div class="card-habilidade">
+                <div class="card-header">
+                    <div class="valor-icone">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-gradient-to-r from-primary to-primary-glow flex items-center justify-center shadow-glow">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-wrench w-6 h-6 text-white">
+                                <path
+                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Ferramentas & Outros</h3>
+                </div>
+
+                <div class="habilidade">
+                    <p>Git</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="90%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>Responsive Design</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="95%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>UI/UX</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="85%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>Docker</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="75%"></div>
+                    </div>
+                </div>
+                <div class="habilidade">
+                    <p>Linux</p>
+                    <div class="barra">
+                        <div class="nivel" data-porcentagem="80%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="descricao-habilidades">Sempre aprendendo e evoluindo. Novas tecnologias são sempre bem-vindas! 🚀
+        </p>
+        </div>
+    </section>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+    <!-- Projetos -->
+    <section id="projetos" class="projetos">
+        <div class="textos-projetos">
+            <h2 class="projetos-titulo">Projetos</h2>
+            <h1 class="titulo-projetos">Trabalhos Recentes</h1>
+            <p class="subtitulo-projetos">Alguns dos projetos que tive o prazer de desenvolver</p>
+        </div>
+
+        <div class="projetos-caixa">
+            <!-- Projeto 1 -->
+            <div class="projetos-card" data-projeto="1">
+                <img src="img/imagek6g.png" alt="K6G - Soluções Industriais" class="projetos-imagem">
+                <h3 class="info-projeto">K6G - Soluções Industriais</h3>
+                <p>Sistema web para gestão e controle industrial.</p>
+                <div class="tecnologias">
+                    <span>ReactJS</span>
+                    <span>JavaScript</span>
+                    <span>PostgreSQL</span>
+                    <span>CSS</span>
+                    <span>JWT</span>
+                    <span>Bootstrap</span>
+                </div>
+            </div>
+
+            <!-- Projeto 2 -->
+            <div class="projetos-card" data-projeto="2">
+                <img src="./img/imagesmar.png" alt="Portfólio Pessoal" class="projetos-imagem">
+                <h3 class="info-projeto">Thesmartestbuysofyourday</h3>
+                <p>Design moderno, responsivo e interativo.</p>
+                <div class="tecnologias">
+                    <span>ReactJS</span>
+                    <span>JavaScript</span>
+                    <span>Bootstrap</span>
+                    <span>CSS</span>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="projetos-card" data-projeto="3">
+                <img src="./img/imagetreinototal.png" alt="Treino Total - Academia" class="projetos-imagem">
+                <h3 class="info-projeto">Treino Total - Academia</h3>
+                <p>Aplicativo web para treinos personalizados.</p>
+                <div class="tecnologias">
+                    <span>ReactJS</span>
+                    <span>JavaScript</span>
+                    <span>CSS</span>
+                    <span>JWT</span>
+                    <span>Bootstrap</span>
+                    <span>PostgreSQL</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODAL DE PROJETO -->
+        <div id="modal-projeto" class="modal">
+            <div class="modal-conteudo">
+                <span class="fechar">&times;</span>
+                <img id="modal-imagem" src="" alt="Imagem do projeto" class="modal-imagem">
+                <h2 id="modal-titulo"></h2>
+                <p id="modal-descricao"></p>
+                <div id="modal-tecnologias" class="modal-tecnologias"></div>
+                <div class="modal-botoes">
+                    <a id="ver-demo" href="#" target="_blank" class="botao-contato">Ver Demo</a>
+                    <a id="ver-codigo" href="#" target="_blank" class="botao-contato">Ver Código</a>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="fimdoprojetos">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-code-xml">
+                <path d="m18 16 4-4-4-4"></path>
+                <path d="m6 8-4 4 4 4"></path>
+                <path d="m14.5 4-5 16"></path>
+            </svg>
+            <span>Novos projetos em desenvolvimento...</span>
+        </div>
+    </section>
+
+
+
+
+
+    <section id="depoimentos" class="depoimentos">
+        <h2 class="titulo-depoimentos">Depoimentos</h2>
+
+        <div class="depoimento-card">
+            <!-- Ícone de aspas -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="quote-icon">
+                <path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 
+        6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path>
+                <path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 
+        1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 
+        6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path>
+            </svg>
+
+            <!-- Conteúdo do depoimento -->
+            <div class="depoimento-conteudo">
+                <img src="img/pessoa1.jpg" alt="Foto do cliente" class="depoimento-foto" id="foto">
+                <div class="depoimento-texto">
+                    <h2 class="nome" id="nome">Brian Cassez</h2>
+                    <p class="cargo-depoimento" id="cargo">CEO - K6G Soluções Industriais</p>
+                    <div class="estrelas" id="estrelas"></div>
+                </div>
+            </div>
+
+            <!-- Depoimento -->
+            <p class="depoimento-mensagem" id="mensagem">
+                “Trabalhar com o Rian foi excepcional. Ele entregou um projeto complexo com qualidade impressionante e
+                dentro do prazo.”
+            </p>
+
+            <!-- Navegação e indicadores juntos -->
+            <div class="depoimento-footer">
+                <div class="indicadores">
+                    <button class="dot ativo" onclick="irParaDepoimento(0)"></button>
+                    <button class="dot" onclick="irParaDepoimento(1)"></button>
+                </div>
+
+                <div class="depoimento-navegacao">
+                    <button class="nav-btn prev" onclick="mudarDepoimento(-1)">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-chevron-left">
+                            <path d="m15 18-6-6 6-6"></path>
+                        </svg>
+                    </button>
+
+                    <button class="nav-btn next" onclick="mudarDepoimento(1)">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-chevron-right">
+                            <path d="m9 18 6-6-6-6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contato" class="contato">
+        <div class="contato-container">
+            <h2 class="contato-titulo">Contato</h2>
+            <h1 class="titulo-contato">Vamos Trabalhar Juntos</h1>
+            <p class="subtitulo-contato">Entre em contato e vamos conversar sobre seu próximo projeto</p>
+
+            <!-- CARD PRINCIPAL -->
+            <div class="contato-card-grande">
+                <h3 class="contato-subtitulo">Pronto para começar seu projeto?</h3>
+                <p class="sub-title">Ofereço serviços completos de desenvolvimento:</p>
+                <ul class="servicos-lista">
+                    <li>Desenvolvimento Web</li>
+                    <li>E-commerce</li>
+                    <li>Aplicações Mobile</li>
+                    <li>Dashboards & CRMs</li>
+                    <li>Consultoria Tech</li>
+                    <li>Manutenção & Suporte</li>
+                </ul>
+                <a href="mailto:durigansrian@hotmail.com?subject=Contato%20-%20Novo%20Projeto&body=Olá%20Rian,%0D%0A%0D%0AGostaria%20de%20conversar%20sobre%20um%20novo%20projeto.%0D%0A%0D%0AAtenciosamente,%0D%0A[Seu%20Nome]"
+                    class="botao-contato">
+                    Enviar Mensagem
+                </a>
+            </div>
+
+
+
+            <!-- CARDS HORIZONTAIS DE CONTATO -->
+            <div class="contato-cards-horizontais">
+                <div class="contato-card-mini">
+                    <div class="icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail">
+                            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                    </div>
+                    <h4 style="color: #fff;">Email</h4>
+                    <p>duriganrian7@gmail.com</p>
+                </div>
+
+                <div class="contato-card-mini">
+                    <div class="icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-message-square">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <h4 style="color: #fff;">WhatsApp</h4>
+                    <p>+55 (16) 99366-8348</p>
+                </div>
+
+                <div class="contato-card-mini">
+                    <div class="icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect width="4" height="12" x="2" y="9"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h4 style="color: #fff;">LinkedIn</h4>
+                    <p>https://www.linkedin.com/in/rian-durigan-727814332</p>
+                </div>
+
+                <div class="contato-card-mini">
+                    <div class="icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-map-pin">
+                            <path
+                                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                            </path>
+                        </svg>
+                    </div>
+                    <h4 style="color: #fff;">Localização</h4>
+                    <p>Barrinha, SP</p>
+                </div>
+            </div>
+
+            <!-- CARD DE REDES SOCIAIS -->
+            <div class="contato-card-redes">
+                <h3 style="color: #fff;" class="contato-subtitulo">Conecte-se nas Redes Sociais</h3>
+                <div class="redes-sociais">
+                    <a href="https://github.com/duriganrian" target="_blank" rel="noopener noreferrer"
+                        class="rede-social" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+                            <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                            </path>
+                            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/rian-durigan-727814332" target="_blank"
+                        rel="noopener noreferrer" class="rede-social" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect width="4" height="12" x="2" y="9"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+
+                    <a href="https://wa.me/5516993668348" target="_blank" rel="noopener noreferrer" class="rede-social"
+                        aria-label="WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-square">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.instagram.com/rian.siqueiradurigan?igsh=MjRlZzNxYjQ2ZmU0" target="_blank"
+                        rel="noopener noreferrer" class="rede-social" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+
+
+            <!-- RODAPÉ FINAL -->
+            <div class="rodape-final">
+                <div class="rodape-linha1">
+                    <div class="rodape-coluna usuario">
+                        <div class="logo">
+                            <a href="#home">rian<span class="logo-underscore">_</span>durigan</a>
+                        </div>
+                        <p class="frase-final">Transformando ideias em experiências digitais</p>
+                        <div class="redes-sociais-mini">
+                            <a href="https://github.com/duriganrian" target="_blank" rel="noopener noreferrer"
+                                class="rede-social-rodape" aria-label="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-github">
+                                    <path
+                                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                                    </path>
+                                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                                </svg>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/rian-durigan-727814332" target="_blank"
+                                rel="noopener noreferrer" class="rede-social-rodape" aria-label="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-linkedin">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect width="4" height="12" x="2" y="9"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a>
+
+
+                            <a href="https://wa.me/5516993668348" target="_blank" rel="noopener noreferrer"
+                                class="rede-social-rodape" aria-label="WhatsApp">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-message-square">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                            </a>
+
+                            <a href="https://www.instagram.com/rian.siqueiradurigan?igsh=MjRlZzNxYjQ2ZmU0"
+                                target="_blank" rel="noopener noreferrer" class="rede-social-rodape"
+                                aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-instagram">
+                                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+                    <div class="rodape-coluna">
+                        <h3>Links Rápidos</h3>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#sobre">Sobre</a></li>
+                            <li><a href="#projetos">Projetos</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="rodape-coluna">
+                        <h3>Serviços</h3>
+                        <ul>
+                            <li>Desenvolvimento Web</li>
+                            <li>E-commerce</li>
+                            <li>Aplicações Mobile</li>
+                            <li>Dashboards & CRMs</li>
+                        </ul>
+                    </div>
+
+                    <div class="rodape-coluna">
+                        <h3>Contato</h3>
+                        <ul>
+                            <li>✉ duriganrian7@gmail.com</li>
+                            <li>💬 WhatsApp: +55 (16) 99366-8348</li>
+                            <li>📍 Barrinha, SP - Brasil</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="divisoria">
+
+                <div class="copy">
+                    <p>© 2025 <strong>Rian Durigan</strong>. Todos os direitos reservados.</p>
+                    <p class="feito">Feito com ❤️ e muito <span class="codigo">{"código"}</span></p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
